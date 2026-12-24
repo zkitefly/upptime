@@ -1,7 +1,7 @@
 url: https://alist.8mi.tech/d/mirror/ms-jdk/Auto/microsoft-jdk-25-windows-aarch64.msi
-status: up
-code: 200
-responseTime: 54970
-lastUpdated: 2026-12-23T03:12:36.304Z
+status: down
+code: 522
+responseTime: 5572
+lastUpdated: 2026-12-24T03:06:35.874Z
 startTime: 2026-11-12T03:21:49.071Z
 generator: Upptime <https://github.com/upptime/upptime>
